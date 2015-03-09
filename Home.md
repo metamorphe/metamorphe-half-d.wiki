@@ -13,7 +13,7 @@
 ## Behavior(model) ##
 + wave
 
-#### storm.io.set_mode(direction, pin1, pin2, pin3 ... ) -> nil
+#### Behavior(direction, pin1, pin2, pin3 ... )
 
     direction := storm.io.{INPUT, OUTPUT}
     pin := {storm.io.D{0..13}, storm.io.A{0..5}, storm.io.GP0}
