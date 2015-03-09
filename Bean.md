@@ -1,16 +1,10 @@
-## Bean (view, mcu) ##
+### Bean (view, mcu) ###
 + Actuator
 + MAC address
 + neighbor*   
 + play(Behavior b)
 
-
-## SpatialBean extends Bean ##
-<!-- Grouping class -->
-+ Location
-
-
-## Actuator ##
+### Actuator ###
 +
-+ ```device_type```
++ device_type
 + dev_category
