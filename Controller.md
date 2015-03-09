@@ -2,13 +2,13 @@
 ### Symbiot (controller) ###
 
 
-## Socket ##
+### Socket
 + send()
 + receive()
 + init()
 
-<!-- GLOBAL -->
-## Scheduler ##
+
+### Scheduler
 + setTimeout()
 + setInterval()
 + setInvokeLater()
