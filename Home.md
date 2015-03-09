@@ -1,1 +1,1 @@
-A wiki for the SymbIoT project. 
+A wiki for the MetaMorphe2.5D project. 
