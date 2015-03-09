@@ -5,6 +5,8 @@
 #### Behavior(model)
     {set,get}Wave :=   
 
-A static helper class for selecting groups of IoT devices. 
 ####SpatialUtil
 + static stream(selector)
+
+
+A static helper class for selecting groups of IoT devices. 
