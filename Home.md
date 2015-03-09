@@ -1,6 +1,4 @@
 
-## Symbiot (controller) ##
-
 
 
 
@@ -11,23 +9,14 @@
 
 
 
-## Socket ##
-+ send()
-+ receive()
-+ init()
-
 
 ## Behavior(model) ##
 + wave
 
+#### storm.io.set_mode(direction, pin1, pin2, pin3 ... ) -> nil
 
-
-<!-- GLOBAL -->
-## Scheduler ##
-+ setTimeout()
-+ setInterval()
-+ setInvokeLater()
-
+    direction := storm.io.{INPUT, OUTPUT}
+    pin := {storm.io.D{0..13}, storm.io.A{0..5}, storm.io.GP0}
 
 <!-- STATIC !!! -->
 
