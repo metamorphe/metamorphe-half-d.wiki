@@ -1,8 +1,8 @@
-## TopoTree{Bean} ##
-+ .getById()
-+ .getByName()
-+ .getByGroup()
-+ .getNearLocation(pos, distance, limit)
+
+## Structural ##
+
+## Symbiot (controller) ##
+
 
 
 ## Bean (view, mcu) ##
@@ -27,7 +27,6 @@
 + location_gps (unique coordinate space)
 
 
-## Symbiot (controller) ##
 
 
 ## Socket ##
