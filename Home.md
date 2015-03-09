@@ -10,15 +10,11 @@
 
 
 
-## Behavior(model) ##
-+ wave
 
-#### Behavior(direction, pin1, pin2, pin3 ... )
 
-    direction := storm.io.{INPUT, OUTPUT}
-    pin := {storm.io.D{0..13}, storm.io.A{0..5}, storm.io.GP0}
-
-<!-- STATIC !!! -->
-
-/* SpatialUtil */
+#### Behavior(model)
+    {set,get}Wave := 
+  
+A static helper class for selecting groups of IoT devices. 
+####SpatialUtil
 + static stream(selector)
